@@ -4,7 +4,7 @@
 
 #include <iostream>
 #include <fstream>
-#include <json/json.hpp>
+#include <json.hpp>
 using json = nlohmann::json;
 
 int SCREEN_WIDTH = 64;
