@@ -35,3 +35,5 @@
 .vscode/
 projects/
 project.json
+
+Makefile

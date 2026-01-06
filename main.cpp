@@ -2,7 +2,6 @@
 #include <SDL3/SDL_image.h>
 #include <SDL3/SDL_ttf.h>
 
-#include <windows.h>
 #include <iostream>
 #include <stdio.h>
 #include <iomanip>
