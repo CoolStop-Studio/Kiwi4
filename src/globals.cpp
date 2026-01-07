@@ -26,8 +26,8 @@ int DEFAULT_FONT = 0;
 int DEFAULT_FONT_SIZE = 5;
 Color DEFAULT_COLOR = Color(255, 255, 255, 255);
 
-std::string DEFAULT_TEXTURE_NAME = "DEFAULT_TEXTURE";
-std::string DEFAULT_FONT_NAME = "DEFAULT_FONT";
+std::string DEFAULT_TEXTURE_PATH = ":resources/kiwi4.png";
+std::string DEFAULT_FONT_PATH = ":resources/kiwi4.ttf";
 
 void loadConfig() {
     std::ifstream file(JSON_PATH);
@@ -43,6 +43,6 @@ void loadConfig() {
 }
 
 void LoadDefaultAssets() {
-    DEFAULT_TEXTURE = Load::loadImage(DEFAULT_TEXTURE_NAME);
-    DEFAULT_FONT = Load::loadFont(DEFAULT_FONT_NAME, DEFAULT_FONT_SIZE);
+    DEFAULT_TEXTURE = Load::loadImage(DEFAULT_TEXTURE_PATH);
+    DEFAULT_FONT = Load::loadFont(DEFAULT_FONT_PATH, DEFAULT_FONT_SIZE);
 }

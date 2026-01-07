@@ -10,5 +10,10 @@ std::string formatPath(std::string path) {
         return path;
     }
 
+    if (path.front() == ':') {
+        path.erase(0, 1);
+        return path;
+    }
+
     return PROJECT_PATH + path;
 }
